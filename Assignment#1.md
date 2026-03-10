@@ -15,7 +15,7 @@
 > https://claude.ai/share/ae15b909-ada3-4f2c-949a-8e3a2f8f48c9
 
 # 5 AI-Assisted Note Creation using ChatGPT (Canvas) - Unit 3 Topic
-> Create a file question5.md and enter the content there
+> data_deduplicatioin.md
 
 # 6 Secure File Upload to AWS S3 using Pre-Signed URL
-> Screenshot of the successful upload 
+> PHOTO-2026-03-10-20-21-57.jpg
